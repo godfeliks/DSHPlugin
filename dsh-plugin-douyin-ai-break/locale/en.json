@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Douyin AI window switcher",
+    "description": "Starts automatically with DSH. While the AI works, it opens Douyin in a dedicated Edge window, minimizes the DSH window, brings DSH forward when a manual approval is requested, minimizes it again after approval, and closes Douyin and restores DSH when work finishes. Disable this plugin to stop the monitor. Windows 10/11 only."
+  }
+}

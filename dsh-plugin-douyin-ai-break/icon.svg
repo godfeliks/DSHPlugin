@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <mask id="douyin-ai-break-play-hole">
+      <rect x="10.5" y="10.5" width="22.5" height="18.5" rx="4" fill="#fff"/>
+      <path d="M19.5 15.2v9.6l8-4.8z" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="3" y="6.5" width="20" height="15" rx="4" fill="#2b6f7a"/>
+  <rect x="10.5" y="10.5" width="22.5" height="18.5" rx="4" fill="#e45c7b" mask="url(#douyin-ai-break-play-hole)"/>
+</svg>
